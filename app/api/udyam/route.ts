@@ -4,7 +4,9 @@ import { Agent } from "undici";
 
 export async function GET() {
   try {
-    const targetUrl = "https://udyamregistration.gov.in/UdyamRegistration.aspx";
+    // const targetUrl = "https://udyamregistration.gov.in/UdyamRegistration.aspx";
+    const targetUrl =
+      "https://openbiz-assignment-backend-production.up.railway.app/";
 
     const res = await fetch(targetUrl, {
       method: "GET",
